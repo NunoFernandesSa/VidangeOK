@@ -39,3 +39,31 @@ Docs: https://docs.expo.dev/eas/index.md
 - If `ios/` and `android/` directories do not exist, they are generated (Continuous Native Generation). Never create or edit them by hand — configure native behavior in `app.json` and config plugins.
 - Expo Go only includes its bundled native modules. After adding a library with native code, the app needs a development build: `npx expo run:ios|android` locally, or `eas build --profile development`.
 - Prefer recommended Expo modules over third-party libraries, and check your available skills before adding dependencies. Docs: https://docs.expo.dev/versions/latest/index.md
+
+## Project description
+
+Car and motorcycle maintenance tracking app, with notification reminders.
+
+Android only for now (this overrides the "cross-platform" guidance
+
+at the top of this file).
+
+Priority: simple and very easy to use. UI text in French.
+
+## Storage
+
+- expo-sqlite/kv-store, only through src/lib/storage.ts
+
+- Do not add Drizzle or another database without asking me
+
+## Project structure
+
+- src/app/: routes only
+
+- src/components/, src/hooks/, src/lib/: everything else
+
+- Create folders and files with rxarch package
+
+## Documentation
+
+- Before changing the structure or the data: read docs/arch.md
